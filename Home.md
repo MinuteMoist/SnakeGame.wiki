@@ -16,4 +16,7 @@ The program was functionally complete but there was no function for the player t
 2. Lack of score system
 
 # Coding Standard
-
+For this project a coding standard is applied in order to ease the contributor's task in modifying and understanding the code that the team is working on. The coding standard are as stated :
+1. Apply appropriate indentation, space and comma in between parameters 
+2. Pascal Case and camelCase for the naming conventions of variables/ objects within the code
+3. Mandatory to have comments to explain functions within the code 
