@@ -14,3 +14,6 @@ The program was functionally complete but there was no function for the player t
 ## Missing Issues
 1. Lack of food for the snake
 2. Lack of score system
+
+# Coding Standard
+
