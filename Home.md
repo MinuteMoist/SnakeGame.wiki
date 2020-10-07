@@ -20,3 +20,14 @@ For this project a coding standard is applied in order to ease the contributor's
 1. Apply appropriate indentation, space and comma in between parameters 
 2. Pascal Case and camelCase for the naming conventions of variables/ objects within the code
 3. Mandatory to have comments to explain functions within the code 
+
+# Extension Ideas
+1. Add save states
+2. Add main menu
+3. Add end state and obstacles
+4. Add food
+5. Add scoring system
+
+# Functional Issues
+1. If the player(snake) goes vertically, the speed increases
+2. No end state for the game, player can only wander around
