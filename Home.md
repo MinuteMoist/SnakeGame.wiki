@@ -15,19 +15,21 @@ The program was functionally complete but there was no function for the player t
 1. Lack of food for the snake
 2. Lack of score system
 
-# Coding Standard
+##  Coding Standard
 For this project a coding standard is applied in order to ease the contributor's task in modifying and understanding the code that the team is working on. The coding standard are as stated :
 1. Apply appropriate indentation, space and comma in between parameters 
 2. Pascal Case and camelCase for the naming conventions of variables/ objects within the code
 3. Mandatory to have comments to explain functions within the code 
 
-# Extension Ideas
+## Extension Ideas
 1. Add save states
 2. Add main menu
 3. Add end state and obstacles
 4. Add food
 5. Add scoring system
+6. Obstacles for the player to avoid
+7. Background music
 
-# Functional Issues
-1. If the player(snake) goes vertically, the speed increases
-2. No end state for the game, player can only wander around
+## Functional Issues
+1. If the player(snake) goes vertically, the speed increases **[FIXED]**
+2. No end state for the game, player can only wander around **[ADDED]**
