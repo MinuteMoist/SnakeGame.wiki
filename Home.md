@@ -22,10 +22,10 @@ For this project a coding standard is applied in order to ease the contributor's
 3. Mandatory to have comments to explain functions within the code 
 
 ## Extension Ideas
-1. Add save states
-2. Add main menu
-3. Add end state and obstacles
-4. Add food
+1. Add save states **[ADDED]**
+2. Add main menu **[ADDED]**
+3. Add end state and obstacles **[ADDED]**
+4. Add food **[ADDED]**
 5. Add scoring system
 6. Obstacles for the player to avoid
 7. Background music
