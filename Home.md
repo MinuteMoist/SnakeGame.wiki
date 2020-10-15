@@ -22,13 +22,16 @@ For this project a coding standard is applied in order to ease the contributor's
 3. Mandatory to have comments to explain functions within the code 
 
 ## Extension Ideas
-1. Add save states **[ADDED]**
+1. Add save states
 2. Add main menu **[ADDED]**
 3. Add end state and obstacles **[ADDED]**
 4. Add food **[ADDED]**
 5. Add scoring system
-6. Obstacles for the player to avoid
-7. Background music
+6. Obstacles for the player to avoid **[ADDED]**
+7. Background music **[ADDED]**
+8. Change colors of game elements
+9. Add sound when player eats food
+10. Add music when game ends
 
 ## Functional Issues
 1. If the player(snake) goes vertically, the speed increases **[FIXED]**
